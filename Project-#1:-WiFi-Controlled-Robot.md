@@ -15,6 +15,7 @@ This Project build understanding of basic motor controlling and Wifi Data proces
     ```
 - Load the project#1 into your Vscode (ONLY)
 - Upload the code using "->" on VSCODE
+- Install APP through resource direction
 
 ### Learning Outcomes
 - How to create Custom Libraries
